@@ -1,2 +1,2 @@
 # privacy-policy
-Fresh Tap Studios Privacy Policy
+FreshTap Studios Privacy Policy
